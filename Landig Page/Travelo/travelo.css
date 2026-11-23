@@ -208,25 +208,24 @@
 /* <!-- /where you want to go section --> */
 
 /* <!-- popular destaniation --> */
-.popular-destaniation-container {
+.popular-containers {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   padding: 0 30px 30px 30px;
 }
-.popular-destination-title {
+.popular-titles {
   margin: 100px 0 50px 0;
   text-align: center;
   width: 90%;
 }
-.popular-destination-title h1 {
-  margin-bottom: 15px;
+.popular-titles h1 {
   font-size: 38px;
   font-weight: 400;
   margin-bottom: 15px;
 }
-.popular-destination-title p {
+.popular-titles p {
   font-weight: 400;
   color: #7a838b;
   text-align: center;
@@ -249,7 +248,7 @@
   position: absolute;
   background-color: black;
   border-radius: 5px;
-  bottom: 0;
+  bottom: 3px;
   top: 0;
   right: 0;
   left: 0;
@@ -258,9 +257,10 @@
 .profile-card:hover {
   transform: translateY(-10px);
 }
-.image {
+.profile-card figure img {
   width: 100%;
   height: 100%;
+  object-fit: cover;
 }
 .note {
   display: flex;
@@ -302,7 +302,7 @@
   }
 }
 @media (min-width: 768px) {
-  .popular-destination-title {
+  .popular-titles {
     width: 60%;
   }
   .profile-card-container {
@@ -318,7 +318,7 @@
   }
 }
 @media (min-width: 992px) {
-  .popular-destination-title {
+  .popular-titles {
     width: 40%;
   }
   .profile-card-container {
@@ -428,6 +428,122 @@
 }
 
 /* <!-- /Newsletter --> */
+
+/* popular-place */
+.popular-place-container {
+  background-color: #f7fafd;
+}
+.place-card {
+  background-color: #ffffff;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.image {
+  border-top-right-radius: 5px;
+  border-top-left-radius: 5px;
+}
+
+.popular-place-note {
+  padding: 25px 20px 25px 20px;
+  line-height: 30px;
+}
+.popular-place-note h3 {
+  font-size: 22px;
+  font-weight: 400;
+  cursor: pointer;
+  margin-bottom: 5px;
+  transition: color 0.3s ease-in;
+}
+
+.place-card:hover .popular-place-note h3 {
+  color: #ff4a52;
+}
+
+.popular-place-note p {
+  font-size: 14px;
+  font-weight: 400;
+  color: #7a838b;
+}
+.bottom-note {
+  display: flex;
+  align-items: baseline;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.rate-and-veiw {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+.rate {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.star {
+  color: #fdae5c;
+  font-size: 14px;
+}
+.veiwer {
+  cursor: pointer;
+  font-size: 14px;
+}
+.last-seen {
+  font-size: 14px;
+  color: #7a838b;
+}
+.cost {
+  color: #ffffff;
+  background-color: #1ec6b6;
+  font-size: 16px;
+  padding: 1px 18px 1px 18px;
+  border-radius: 10px;
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out;
+}
+
+.place-card:hover .cost {
+  background-color: #ff4a52;
+}
+.btn {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 15px 35px 15px 35px;
+  border-radius: 5px;
+  border: 1px solid #ff4a52;
+  background-color: #ff4a52;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+.btn:hover {
+  background-color: #32b4b0;
+  border: 1px solid #32b4b0;
+}
+@media (min-width: 768px) {
+  .place-card {
+    min-width: 332px;
+    max-width: 349px;
+    width: 47%;
+  }
+}
+@media (min-width: 992px) {
+  .place-card {
+    min-width: 289px;
+    max-width: 349px;
+    width: 30%;
+  }
+}
+
+/* /popular-place */
+
 /* video */
 .video-container {
   background-image: url(image/video.png);
