@@ -16,6 +16,11 @@
   align-items: center;
   position: relative;
 }
+.nav-menu {
+  display: flex;
+  gap: 25px;
+  display: none;
+}
 .nav-menu li a {
   color: #040e27;
   font-size: 15px;
@@ -24,7 +29,7 @@
 .nav-menu li a:hover {
   color: #1ec6b6;
 }
-.nav-menu,
+
 .nav-icon,
 .social-media {
   display: none;
@@ -81,6 +86,25 @@
   .nav-icon {
     display: flex;
   }
+}
+
+.collapse {
+  width: 90%;
+  gap: 0;
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+  justify-content: center;
+  position: absolute;
+  background-color: #ffffff;
+  top: 65px;
+right: 5%;
+left: 5%;
+  z-index: 2;
+}
+.collapse li a {
+  padding: 10px;
+  display: flex;
 }
 @media (min-width: 1200px) {
   .social-media {
