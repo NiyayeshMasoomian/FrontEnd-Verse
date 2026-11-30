@@ -21,28 +21,51 @@ body {
   justify-content: space-between;
   align-items: center;
   height: 80px;
-  padding: 10px;
+
+  position: relative;
 }
 .header img {
   width: 100px;
   height: auto;
 }
-.navbar {
-  display: none;
-}
-.navbar ul li a {
+.navbar-menu li a {
   font-size: 12px;
   font-weight: 600;
   color: #191919;
   transition: color 0.2s ease-in-out;
 }
-.navbar ul li a:hover {
+.navbar-menu li a:hover {
   color: #f8b500;
 }
-.navbar ul {
+.navbar-menu {
   list-style-type: none;
   display: flex;
   gap: 20px;
+  display: none;
+}
+.toggler {
+  transition: color 0.3s ease-in-out;
+  font-size: 15px;
+}
+.toggler:hover {
+  color: #f8b500;
+}
+.collapce {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  gap: 0;
+  position: absolute;
+  top: 80px;
+  left: 0;
+  z-index: 2;
+  box-shadow:4px 0 10px #cacaca,-4px 0px 10px #cacaca;
+}
+.collapce li {
+  padding: 12px;
+  border-bottom: 1px solid #eeeeee;
 }
 @media (min-width: 576px) {
   .container {
@@ -65,7 +88,7 @@ body {
   .container {
     max-width: 992px;
   }
-  .navbar ul {
+  .navbar-menu {
     display: flex;
     gap: 30px;
   }
@@ -408,7 +431,7 @@ footer div {
   .footer-background {
     max-width: 992px;
   }
-   .about-newsbit {
+  .about-newsbit {
     max-width: 40%;
   }
 }
