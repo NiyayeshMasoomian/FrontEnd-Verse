@@ -1,0 +1,236 @@
+@import url(variables.css);
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style-type: none;
+  /* font-family: "Cormorant Garamond", serif;
+  font-family: "Great Vibes", cursive;
+    font-family: "Sacramento", cursive;
+  font-family: "Lato", sans-serif; */
+}
+body {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* navbar */
+
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+}
+.menu {
+  display: flex;
+  justify-content: space-between;
+  display: none;
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 700;
+  font-size: clamp(12px, 10vw, 20px);
+}
+.menu li a {
+  color: var(--rose-gold);
+  transition:
+    color 0.3s ease-in-out,
+    font-size 0.4s ease-in-out;
+}
+.menu li a:hover {
+  color: var(--olive-green);
+  font-size: 22px;
+}
+nav img {
+  max-width: 190px;
+  height: auto;
+}
+.icons {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  color: var(--rose-gold);
+  margin-right: 10px;
+  margin-left: 15px;
+  background-color: transparent;
+}
+.icons i {
+  transition:
+    color 0.3s ease-in-out,
+    font-size 0.4s ease-in-out;
+}
+.icons i:hover {
+  color: var(--olive-green);
+  font-size: 18px;
+}
+
+@media (min-width: 768px) {
+  .toggler {
+    display: none;
+  }
+  .menu {
+    display: flex;
+    width: 35%;
+    gap: 7%;
+  }
+}
+@media (min-width: 992px) {
+  nav img {
+    max-width: 230px;
+    height: auto;
+  }
+}
+/* navbar */
+
+/* hero-section */
+.hero-section {
+  background-image: url(../Images/Hero-section.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top;
+  min-height: 400px;
+  width: 100%;
+  position: relative;
+  padding: 0 10px 0 10px;
+}
+
+.hero-section::after {
+  content: "";
+  background-color: #000000;
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  opacity: 0.1;
+}
+.hero-section div {
+  padding: 10px 35px 10px 35px;
+  z-index: 2;
+  text-align: center;
+  line-height: 35px;
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  top: 30%;
+  color: var(--deep-burgundy);
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 800;
+  min-width: 450px;
+  max-width: 500px;
+  border: 1px solid #000000;
+  border-radius: 5px;
+  background-color: #ffffff;
+}
+.hero-note {
+  letter-spacing: 3px;
+  font-size: clamp(12px, 5vw, 16px);
+}
+.hero-section div h1 {
+  color: #000000;
+  font-size: clamp(35px, 5vw, 45px);
+}
+.hero-desc {
+  font-size: clamp(14px, 5vw, 16px);
+}
+.btn {
+  color: #000000;
+  border: none;
+  padding: 5px 10px 5px 10px;
+  background-color: var(--light-green);
+  font-size: clamp(13px, 3vw, 15px);
+  border-radius: 20px;
+  transition: all 0.4s ease-in-out;
+}
+.btn i {
+  background-color: transparent;
+}
+.btn:hover {
+  background-color: var(--deep-burgundy);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+@media (min-width: 768px) {
+  .hero-section {
+    min-height: 600px;
+  }
+  .hero-section div {
+    top: 38%;
+  }
+}
+/* hero-section */
+
+/* option */
+.services {
+  padding: 40px 30px 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+}
+.card-container {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.title {
+  color: #000000;
+  font-size: clamp(35px, 5vw, 45px);
+  font-family: "Cormorant Garamond", serif;
+  margin-bottom: 30px;
+}
+.services-cards {
+  background-color: var(--light-green);
+  line-height: 30px;
+  padding: 15px 30px 15px 30px;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  max-width: 255px;
+}
+.services-cards h3 {
+  color: var(--dark-green);
+  font-size: clamp(16px, 5vw, 23px);
+}
+.services-cards p {
+  color: rgb(57, 56, 56);
+  font-size: clamp(14px, 3vw, 20px);
+}
+.services-cards span {
+  align-self: center;
+  width: 45%;
+  color: rgb(47, 82, 12);
+  padding: 20px;
+  font-size: 40px;
+  border-radius: 50%;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+@media (min-width: 768px) {
+  .card-container {
+    flex-direction: row;
+        gap: 5px;
+  }
+  .services {
+    padding: 40px 10px 40px 10px;
+  }
+}
+@media (min-width: 992px) {
+  .card-container {
+    gap: 20px;
+  }
+  .services-cards {
+  max-width:30%;
+  }
+  .services-cards{
+    width: 30%;
+  }
+}
+/* option */

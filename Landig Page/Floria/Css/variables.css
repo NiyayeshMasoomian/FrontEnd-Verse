@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+
+@import url('https://fonts.googleapis.com/css2?family=Sacramento&display=swap');
+
+:root {
+  --dusty-rose: #c77b85;
+  --blush-pink: #eabfc2;
+  --light-green: #D3D7B5;
+  --rose-gold: #b53645;
+  --olive-green: #868272;
+  --dark-green :#324A3D;
+  --deep-burgundy: #743e4b;
+  --soft-beige: #e9d9cc;
+    --milkey:#E1D3DA;
+}
