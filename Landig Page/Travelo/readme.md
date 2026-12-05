@@ -1,4 +1,7 @@
 ## Travelo Landing Page
+
+-flexbox and grid version
+
 A responsive travel landing page built as part of the Frontend Verse repository.
 
 This project recreates the layout of a modern travel website to strengthen practical front-end development skills through building a real-world interface from scratch.
