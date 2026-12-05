@@ -1,5 +1,6 @@
 ## NewsBit Landing Page
 
+-flexbox and grid version
 
 A responsive news-style landing page built as part of the Frontend Verse repository.
 
