@@ -4,7 +4,6 @@
 
 A responsive news-style landing page built as part of the Frontend Verse repository.
 
-
 This project focuses on:
 
 - Semantic HTML
@@ -14,9 +13,8 @@ This project focuses on:
 - Mobile-First Development
 - Component-Based Structure
 
-
-
 ## Features
+
 Responsive navigation menu
 
 - Hero news section
@@ -26,15 +24,15 @@ Responsive navigation menu
 - Newsletter subscription form
 - Responsive footer
 
-
-
 ## Technologies
+
 - HTML5
 - CSS3
 - Flexbox
+- Grid
 - Font Awesome
-
 
 ## Project Versions
 
-- Flexbox Version 
+- Flexbox Version
+- Grid Version

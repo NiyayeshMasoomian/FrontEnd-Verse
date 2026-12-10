@@ -7,10 +7,12 @@ A responsive travel landing page built as part of the Frontend Verse repository.
 This project recreates the layout of a modern travel website to strengthen practical front-end development skills through building a real-world interface from scratch.
 
 ## This project focuses on
+
 - Semantic HTML5
- - Responsive Design
+- Responsive Design
 - Mobile-First Development
 - Flexbox Layouts
+- Grid Layouts
 - CSS Variables
 - Responsive Navigation
 - Features
@@ -27,12 +29,15 @@ This project recreates the layout of a modern travel website to strengthen pract
 - Responsive layouts for mobile, tablet, and desktop
 
 ## Technologies
+
 - HTML5
 - CSS3
 - Flexbox
+- Grid
 - CSS Variables
 - Font Awesome
 - Google Fonts
 
 ## Learning Goals
+
 This project was created to improve practical front-end development skills by recreating a real-world landing page using semantic HTML, modern CSS, responsive design techniques without relying on CSS frameworks.
