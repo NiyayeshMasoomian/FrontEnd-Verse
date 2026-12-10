@@ -259,8 +259,8 @@
 .profile-card-container {
   padding: 0 30px 0 30px;
   margin-bottom: 50px;
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-auto-columns: 1fr;
   gap: 30px;
 }
 .profile-card {
@@ -320,7 +320,7 @@
 .profile-card:hover .note p {
   background-color: #ff4a52;
 }
-@media screen and (min-width: 576px) {
+@media (min-width: 576px) {
   .profile-card-container {
     padding: 0;
   }
@@ -330,15 +330,7 @@
     width: 60%;
   }
   .profile-card-container {
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-  }
-  .profile-card {
-    min-width: 332px;
-    max-width: 349px;
-    width: 47%;
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 @media (min-width: 992px) {
@@ -346,13 +338,7 @@
     width: 40%;
   }
   .profile-card-container {
-    max-width: 1110px;
-    gap: 30px;
-  }
-  .profile-card {
-    min-width: 289px;
-    max-width: 349px;
-    width: 30%;
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 /* <!-- /popular destaniation --> */
@@ -457,17 +443,25 @@
 .popular-place-container {
   background-color: #f7fafd;
 }
-.place-card {
+.place-card figure {
   background-color: #ffffff;
   border-radius: 5px;
   display: flex;
   flex-direction: column;
   position: relative;
 }
-
-.image {
+.place-card-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  padding: 0 30px 0 30px;
+}
+.place-card figure img {
   border-top-right-radius: 5px;
   border-top-left-radius: 5px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .popular-place-note {
@@ -551,21 +545,21 @@
   background-color: #32b4b0;
   border: 1px solid #32b4b0;
 }
+@media (min-width: 576px) {
+  .place-card-container {
+    padding: 0;
+  }
+}
 @media (min-width: 768px) {
-  .place-card {
-    min-width: 332px;
-    max-width: 349px;
-    width: 47%;
+  .place-card-container {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 @media (min-width: 992px) {
-  .place-card {
-    min-width: 289px;
-    max-width: 349px;
-    width: 30%;
+  .place-card-container {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
-
 /* /popular-place */
 
 /* video */
@@ -729,7 +723,7 @@ footer {
     gap: 9px;
   }
 }
-@media screen and (min-width: 992px) {
+@media (min-width: 992px) {
   .footer-container {
     gap: 10px;
     max-width: 1430px;
