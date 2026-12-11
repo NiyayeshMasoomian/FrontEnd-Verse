@@ -1,9 +1,8 @@
-
-# Dark Dashboard Table
+# 📜 Dark Dashboard Table
 
 A dark-themed dashboard table UI example built with HTML and CSS.
 
-## Features
+## 💡 Features
 
 - Dark mode table styling
 - Alternating row colors
@@ -11,15 +10,15 @@ A dark-themed dashboard table UI example built with HTML and CSS.
 - Custom typography
 - Dashboard-inspired UI layout
 
-## Technologies
+## 🍄 Technologies
 
 - HTML5
 - CSS3
 
-## Overview
+## ⭐️ Overview
 
 This example demonstrates table styling techniques for dashboard-style interfaces using classic CSS layout and hover interactions.
 
-## Preview
+## 💻 Preview
 Desktop version screenshots are available in the preview folder.
 

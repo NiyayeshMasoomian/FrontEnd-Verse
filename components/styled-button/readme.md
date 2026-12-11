@@ -1,8 +1,8 @@
-# Custom Buttons
-
+# 🪄 Custom Buttons
+ 
 A collection of custom button and interactive UI element examples created with HTML and CSS.
 
-## Included Examples
+## 🎀 Included Examples
 
 - Shadow buttons
 - Press-effect buttons
@@ -11,12 +11,12 @@ A collection of custom button and interactive UI element examples created with H
 - Interactive icons
 - UI state variations
 
-## Technologies
+## 🫧 Technologies
 
 - HTML5
 - CSS3
 - Font Awesome
 
-## Purpose
+## 📝 Purpose
 
 This section contains reusable button styles and interactive UI examples for practicing frontend styling, hover effects, transitions, and component-based interface design.

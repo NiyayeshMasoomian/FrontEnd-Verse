@@ -1,8 +1,8 @@
-# Sticky Navbar
+# 📜 Sticky Navbar
 
 A collection of navigation menu examples built with different CSS layout techniques.
 
-## Included Examples
+## ⭐️ Included Examples
 
 - Inline-block navigation bars
 - Flexbox navigation bars
@@ -10,13 +10,13 @@ A collection of navigation menu examples built with different CSS layout techniq
 - Horizontal navigation layouts
 - Interactive menu states
 
-## Technologies
+## 🍄 Technologies
 
 - HTML5
 - CSS3
 - Flexbox
 - Font Awesome
 
-## Purpose
+## 🍀 Purpose
 
 This section demonstrates different approaches to building navigation menus, focusing on layout techniques, alignment methods, and interactive UI patterns.

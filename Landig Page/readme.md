@@ -4,12 +4,12 @@ A collection of landing page projects built as part of frontend development lear
 
 ## Included Examples
 
--🪐 Transit Landing Page
--✈️ Travelo Landing Page
--💰 Newsbit Landing Page
--🌸 Floria Landing Page
+🪐 -Transit Landing Page
+✈️ -Travelo Landing Page
+💰 -Newsbit Landing Page
+🌸 -Floria Landing Page
 
-## Technologies
+## 💻 Technologies
 
 - HTML5
 - CSS3
@@ -19,7 +19,7 @@ A collection of landing page projects built as part of frontend development lear
 - Google Fonts
 - Responsive Design
 
-## Purpose
+## 📱 Purpose
 
 This section focuses on learning and practicing modern frontend development through real-world landing page projects. The examples reinforce layout design, responsive implementation, semantic HTML, and reusable CSS techniques.
 
