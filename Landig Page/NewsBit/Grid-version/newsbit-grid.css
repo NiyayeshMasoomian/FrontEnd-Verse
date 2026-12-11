@@ -112,21 +112,27 @@ body {
 
 .main-card {
   background-image: url(images/slider-1.jpg);
+  grid-area: main;
 }
 .secound-card {
   background-image: url(images/slider-2.jpg);
+  grid-area: one;
 }
 .third-card {
   background-image: url(images/slider-3.jpg);
+  grid-area: two;
 }
 .fourth-card {
   background-image: url(images/slider-4.jpg);
+  grid-area: three;
 }
 .fifth-card {
   background-image: url(images/slider-5.jpg);
+  grid-area: four;
 }
 .sixth-card {
   background-image: url(images/slider-6.jpg);
+  grid-area: five;
 }
 .hero-card {
   background-repeat: no-repeat;
@@ -139,6 +145,7 @@ body {
   display: grid;
   grid-template-columns: 1fr;
   grid-template-rows: repeat(6, 300px);
+  grid-template-areas: "main" "one" "two" "three" "four" "five";
   gap: 10px;
 }
 
@@ -191,27 +198,9 @@ body {
 
 @media (min-width: 768px) {
   .hero-section {
-  grid-template-columns: repeat(3, 1fr);
-  grid-template-rows: repeat(3, 200px);
-  }
-  .main-card {
-    grid-column-start: 1;
-    grid-column-end: 3;
-
-    grid-row-start: 1;
-    grid-row-end: 3;
-  }
-  .secound-card {
-    grid-column-start: 3;
-    grid-column-end: 4;
-    grid-row-start: 1;
-    grid-row-end: 2;
-  }
-  .third-card {
-    grid-column-start: 3;
-    grid-column-end: 4;
-    grid-row-start: 2;
-    grid-row-end: 3;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 200px);
+    grid-template-areas: "main main one" "main main two" "three four five";
   }
   .description-hero {
     background-color: transparent;
