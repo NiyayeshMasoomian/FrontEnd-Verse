@@ -1,4 +1,4 @@
-## Travelo Landing Page
+## ✈️ Travelo Landing Page 
 
 -flexbox and grid version
 
@@ -6,7 +6,7 @@ A responsive travel landing page built as part of the Frontend Verse repository.
 
 This project recreates the layout of a modern travel website to strengthen practical front-end development skills through building a real-world interface from scratch.
 
-## This project focuses on
+## 🏖 This project focuses on 
 
 - Semantic HTML5
 - Responsive Design
@@ -28,7 +28,7 @@ This project recreates the layout of a modern travel website to strengthen pract
 - Interactive hover effects
 - Responsive layouts for mobile, tablet, and desktop
 
-## Technologies
+## 🏕 Technologies 
 
 - HTML5
 - CSS3
@@ -38,6 +38,6 @@ This project recreates the layout of a modern travel website to strengthen pract
 - Font Awesome
 - Google Fonts
 
-## Learning Goals
+## 🏔 Learning Goals 
 
 This project was created to improve practical front-end development skills by recreating a real-world landing page using semantic HTML, modern CSS, responsive design techniques without relying on CSS frameworks.
