@@ -4,16 +4,26 @@
 
 @import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
 
-@import url('https://fonts.googleapis.com/css2?family=Sacramento&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Sacramento&display=swap");
 
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+/* font-family: "Great Vibes", cursive;
+  font-family: "Sacramento", cursive;
+  font-family: "Rubik", sans-serif;
+  font-family: "Lato", sans-serif; */
 :root {
-  --dusty-rose: #c77b85;
-  --blush-pink: #eabfc2;
-  --light-green: #D3D7B5;
-  --rose-gold: #b53645;
-  --olive-green: #868272;
-  --dark-green :#324A3D;
-  --deep-burgundy: #743e4b;
-  --soft-beige: #e9d9cc;
-    --milkey:#E1D3DA;
+  --title: #c9184a;
+  --description: #ff4d6d;
+  --first-pink: #f4acb7;
+  --secound-pink: #ffcad4;
+  --third-pink: #edafb8;
+  --fourth-pink: #ffe5ec;
+  --fifth-pink: #880d1e;
+  --sixth-pink: #fffbfc;
+  --first-green: #4a5759;
+  --secound-green: #b0c4b1;
+  --third-green: #dedbd2;
+  --first-blue: #1b4965;
+  --secound-blue: #5fa8d3;
+  --third-blue: #bee9e8;
 }
