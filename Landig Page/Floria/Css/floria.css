@@ -115,8 +115,8 @@ nav img {
   text-align: center;
   line-height: 35px;
   position: absolute;
-  left: 4%;
-  right: 4%;
+  left: 5%;
+  right: 5%;
   top: 18%;
   color: var(--first-green);
   font-family: "Cormorant Garamond", serif;
@@ -196,7 +196,6 @@ nav img {
   display: flex;
   flex-direction: column;
   align-items: center;
-
   font-family: "Rubik", sans-serif;
   position: relative;
   cursor: pointer;
@@ -268,16 +267,19 @@ nav img {
 }
 .favourite-container button {
   margin-top: 50px;
-  background-color: var(--description);
+  background-color: var(--fifth-pink);
   border: none;
   border-radius: 40px;
   color: #ffffff;
   font-size: clamp(14px, 4vw, 18px);
   padding: 10px 20px 10px 20px;
-  transition: background-color 0.2s ease;
+  transition: background-color 0.3s ease-in-out;
 }
 .favourite-container button:hover {
-  background-color: var(--fifth-pink);
+  background-color: var(--secound-pink);
+}
+.favourite-container button:active {
+  background-color: var(--first-green);
 }
 @media (min-width: 576px) {
   .cards {
@@ -385,3 +387,111 @@ nav img {
 }
 
 /* servises */
+/* < opinion > */
+.opinion-container {
+  background-image: url(../Images/point\ of\ veiw.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  max-height: 270px;
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+.opinion-container::after {
+  content: "";
+  background-color: #000000;
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  opacity: 0.1;
+}
+.opinion{
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+.opinion-note {
+  text-align: center;
+  max-width: 350px;
+  padding: 20px;
+  z-index: 2;
+  text-align: center;
+  max-width: 310px;
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 800;
+  border: 1px solid #000000;
+  border-radius: 5px;
+  background-color: #ffffff;
+}
+.opinion-note h4 {
+  font-size: clamp(35px, 5vw, 45px);
+  color: var(--fifth-pink);
+}
+.opinion-note p {
+  color: var(--first-green);
+  margin-top: 10px;
+  font-family: "Rubik", sans-serif;
+  font-size: clamp(12px, 2vw, 14px);
+  font-weight: 400;
+}
+.opinion-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 270px;
+  font-family: "Rubik", sans-serif;
+  z-index: 3;
+}
+.opinion-container form input {
+  outline: none;
+  padding: 10px 10px 10px 15px;
+  border-radius: 20px;
+  border: 1px solid var(--third-pink);
+  background-color: var(--third-pink);
+  color: var(--fifth-pink);
+  font-size: 16px;
+  transition: all 0.4s ease-in-out;
+}
+.opinion-container form input:focus {
+  box-shadow:
+    1px 1px 5px var(--secound-pink),
+    -1px -1px 5px var(--secound-pink);
+  background-color: var(--first-pink);
+}
+.opinion-container form input::placeholder {
+  color: var(--fifth-pink);
+}
+.opinion-container form button {
+  border-radius: 20px;
+  border: 1px solid var(--fifth-pink);
+  background-color: var(--fifth-pink);
+  color: #ffffff;
+  font-size: 16px;
+  padding: 10px;
+  transition: all 0.3s ease-in-out;
+}
+.opinion-container form button:hover {
+  background-color: var(--secound-pink);
+  border: 1px solid var(--secound-pink);
+}
+.opinion-container form button:active {
+  background-color: var(--first-green);
+  border: 1px solid var(--first-green);
+}
+@media (min-width:768px) {
+  .opinion {
+    width: 90%;
+    flex-direction: row;
+    justify-content: center;
+margin-top: 10px;
+gap: 50px;
+  }
+}
+/* < opinion > */
