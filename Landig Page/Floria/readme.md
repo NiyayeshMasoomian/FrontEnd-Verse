@@ -1,4 +1,4 @@
-## 🧚🏻‍♀️🌸 Floria – Flower Shop Website
+## 🧚🏻‍♀️🌸 Floria Landing Page
 
 A responsive flower shop website designed to showcase beautiful floral arrangements for every occasion.
 
