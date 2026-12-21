@@ -11,7 +11,9 @@ body {
   max-width: 1500px;
   margin: auto;
 }
-
+.total {
+  background-color: var(--dirty-white);
+}
 /* navbar */
 nav {
   display: flex;
@@ -170,19 +172,158 @@ nav img {
 }
 /* hero-section */
 
+/* occasion  */
+.occasion-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 0 30px 0;
+  border-top: 2px solid var(--dark-gray);
+  border-bottom: 2px solid var(--dark-gray);
+}
+.title-occasion {
+  color: #000000;
+  font-size: clamp(28px, 5vw, 38px);
+  font-family: "Cormorant Garamond", serif;
+  margin-bottom: 10px;
+  position: relative;
+}
+.occasion-container p {
+  color: var(--fifth-pink);
+  margin-bottom: 25px;
+  font-size: clamp(12px, 2vw, 16px);
+  font-family: "Rubik", sans-serif;
+}
+.option-model {
+  display: grid;
+  grid-template-columns: repeat(1, 280px);
+  grid-template-areas: "vase" "bouqust" "box";
+  justify-content: center;
+  gap: 15px;
+}
+.with-vase {
+  grid-area: vase;
+}
+.with-bouqust {
+  grid-area: bouqust;
+}
+.with-box {
+  grid-area: box;
+}
+
+.occasion-card {
+  background-color: #ffffff;
+  border: 1px solid var(--fifth-pink);
+  width: 110px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "Rubik", sans-serif;
+  position: relative;
+  cursor: pointer;
+}
+.occasion-card h3 {
+  font-size: 13px;
+  margin: 10px;
+  font-weight: 400;
+}
+.occasion-card div p {
+  font-size: 15px;
+}
+.occasion-card img {
+  width: 108px;
+  height: 115px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+.form div {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  background-color: var(--gray);
+  border-radius: 10px;
+  padding: 20px;
+}
+.model {
+  font-size: clamp(18px, 3vw, 21px);
+  font-family: "Rubik", sans-serif;
+  font-weight: 400;
+  color: #000000;
+}
+@media (min-width: 576px) {
+  .option-model {
+    grid-template-columns: repeat(4, 130px);
+    grid-template-areas: "vase vase bouqust bouqust" "vase vase bouqust bouqust" ". box box ." ". box box .";
+  }
+  .form {
+    padding: 20px 5px 20px 5px;
+  }
+}
+@media (min-width: 768px) {
+  .option-model {
+    grid-template-columns: repeat(4, 175px);
+  }
+  .form div {
+    gap: 10px;
+  }
+}
+@media (min-width: 992px) {
+  .option-model {
+    grid-template-columns: repeat(3, 300px);
+    grid-template-areas: "vase bouqust box";
+  }
+  .form div {
+    gap: 20px;
+  }
+}
+@media (min-width: 1200px) {
+  .option-model {
+    grid-template-columns: repeat(6, 185px);
+    grid-template-areas: "vase vase bouqust bouqust box box";
+  }
+  .form div {
+    gap: 13px;
+  }
+}
+@media (min-width: 1300px) {
+  .option-model {
+    grid-template-columns: repeat(6, 195px);
+    grid-template-areas: "vase vase bouqust bouqust box box";
+    gap: 18px;
+  }
+  .form div {
+    gap: 25px;
+  }
+}
+@media (min-width: 1400px) {
+  .option-model {
+    grid-template-columns: repeat(6, 210px);
+  }
+  .form div {
+    gap: 20px;
+  }
+}
+/* occasion  */
+
 /* favourite */
 .favourite-container {
   display: flex;
   flex-direction: column;
   align-items: center;
   padding: 30px 0 30px 0;
-  border-bottom: 2px solid var(--title);
-  background-color: var(--sixth-pink);
 }
 .cards {
   display: grid;
   justify-content: center;
-  grid-template-columns: repeat(1, 230px);
+  grid-template-columns: repeat(1, 195px);
   gap: 20px;
 }
 .flower-card {
@@ -227,8 +368,8 @@ nav img {
   font-size: 15px;
 }
 .flower-card img {
-  width: 100%;
-  height: 246px;
+  width: 190px;
+  height: 190px;
   border-top-left-radius: 10px;
   border-top-right-radius: 10px;
 }
@@ -244,8 +385,8 @@ nav img {
 }
 .favourite-view {
   color: var(--fifth-pink);
-  margin-bottom: 5px;
-  font-size: clamp(17px, 3vw, 20px);
+  margin-bottom: 8px;
+  font-size: clamp(14px, 3vw, 18px);
 }
 .favourite-desc {
   margin-bottom: 35px;
@@ -255,14 +396,15 @@ nav img {
 .title-favourite {
   text-align: center;
   color: #000000;
-  font-size: clamp(35px, 5vw, 45px);
+  font-size: clamp(28px, 5vw, 38px);
   font-family: "Cormorant Garamond", serif;
-  margin-bottom: 20px;
+  margin-bottom: 10px;
   position: relative;
 }
 
 .favourite-header p {
   text-align: center;
+  width: 80%;
   font-family: "Rubik", sans-serif;
 }
 .favourite-container button {
@@ -283,24 +425,29 @@ nav img {
 }
 @media (min-width: 576px) {
   .cards {
-    grid-template-columns: repeat(2, 230px);
-    gap: 20px;
+    grid-template-columns: repeat(2, 195px);
   }
 }
 @media (min-width: 768px) {
   .cards {
-    grid-template-columns: repeat(3, 230px);
+    grid-template-columns: repeat(3, 195px);
   }
 }
 @media (min-width: 992px) {
   .cards {
-    grid-template-columns: repeat(3, 230px);
+    grid-template-columns: repeat(3, 195px);
+  }
+}
+@media (min-width: 1300px) {
+  .cards {
+    grid-template-columns: repeat(6, 195px);
+    gap: 18px;
   }
 }
 @media (min-width: 1400px) {
   .cards {
-    grid-template-columns: repeat(6, 220px);
-    gap: 10px;
+    grid-template-columns: repeat(6, 195px);
+    gap: 32px;
   }
 }
 /* favourite */
@@ -311,9 +458,7 @@ nav img {
   flex-direction: column;
   gap: 20px;
   justify-content: center;
-  padding: 30px;
-  background-color: var(--seven-pink);
-  border-bottom: 2px solid var(--title);
+  padding: 25px;
 }
 .card-container {
   display: grid;
@@ -325,13 +470,13 @@ nav img {
 .title-services {
   text-align: center;
   color: #000000;
-  font-size: clamp(35px, 5vw, 45px);
+  font-size: clamp(28px, 5vw, 38px);
   font-family: "Cormorant Garamond", serif;
   position: relative;
 }
 
 .services-cards {
-  background-color: var(--fourth-pink);
+  background-color: var(--third-green);
   line-height: 20px;
   padding: 10px;
   border-radius: 5px;
@@ -348,13 +493,13 @@ nav img {
   font-size: clamp(13px, 3vw, 15px);
 }
 .services-cards p {
-  color: var(--fifth-pink);
+  color: var(--fourth-green);
   font-size: clamp(12px, 1vw, 13px);
 }
 .services-cards span {
   align-self: center;
   width: 40%;
-  color: var(--fifth-pink);
+  color: var(--first-green);
   padding: 30px;
   font-size: 35px;
   border-radius: 50%;
@@ -410,8 +555,8 @@ nav img {
   bottom: 0;
   opacity: 0.1;
 }
-.opinion{
-    display: flex;
+.opinion {
+  display: flex;
   justify-content: center;
   align-items: center;
   flex-direction: column;
@@ -485,13 +630,13 @@ nav img {
   background-color: var(--first-green);
   border: 1px solid var(--first-green);
 }
-@media (min-width:768px) {
+@media (min-width: 768px) {
   .opinion {
     width: 90%;
     flex-direction: row;
     justify-content: center;
-margin-top: 10px;
-gap: 50px;
+    margin-top: 10px;
+    gap: 50px;
   }
 }
 /* < opinion > */
