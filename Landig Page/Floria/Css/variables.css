@@ -21,10 +21,14 @@
   --fifth-pink: #880d1e;
   --sixth-pink: #fffbfc;
   --seven-pink: #fff4f6;
-  --first-green: #4a5759;
+  --gray:#EDE5E6;
+  --dark-gray:#969391;
+  --first-green: #394445;
   --secound-green: #b0c4b1;
-  --third-green: #dedbd2;
+  --third-green: #E5E8DF;
+  --fourth-green:#5a6957;
   --first-blue: #1b4965;
   --secound-blue: #5fa8d3;
   --third-blue: #bee9e8;
+  --dirty-white:#FAF9F8;
 }
