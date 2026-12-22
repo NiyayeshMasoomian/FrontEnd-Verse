@@ -186,7 +186,7 @@ nav img {
   font-size: clamp(28px, 5vw, 38px);
   font-family: "Cormorant Garamond", serif;
   margin-bottom: 10px;
-  position: relative;
+  font-weight: 900;
 }
 .occasion-container p {
   color: var(--fifth-pink);
@@ -313,8 +313,8 @@ nav img {
 }
 /* occasion  */
 
-/* favourite */
-.favourite-container {
+/* favorite */
+.favorite-container {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -345,12 +345,12 @@ nav img {
   position: absolute;
   right: 20px;
   top: 20px;
-  font-size: 20px;
+  font-size: 15px;
   background-color: #ffffff;
   border-radius: 100%;
   color: rgb(82, 82, 82);
   text-align: center;
-  padding: 10px;
+  padding: 8px;
 }
 
 .flower-card div {
@@ -378,36 +378,36 @@ nav img {
   color: #ee9b00;
   font-size: 12px;
 }
-.favourite-header {
+.favorite-header {
   display: flex;
   align-items: center;
   flex-direction: column;
 }
-.favourite-view {
+.favorite-view {
   color: var(--fifth-pink);
   margin-bottom: 8px;
   font-size: clamp(14px, 3vw, 18px);
 }
-.favourite-desc {
+.favorite-desc {
   margin-bottom: 35px;
   color: var(--title);
   font-size: clamp(10px, 3vw, 15px);
 }
-.title-favourite {
+.title-favorite {
   text-align: center;
   color: #000000;
   font-size: clamp(28px, 5vw, 38px);
   font-family: "Cormorant Garamond", serif;
   margin-bottom: 10px;
-  position: relative;
+  font-weight: 900;
 }
 
-.favourite-header p {
+.favorite-header p {
   text-align: center;
   width: 80%;
   font-family: "Rubik", sans-serif;
 }
-.favourite-container button {
+.favorite-container button {
   margin-top: 50px;
   background-color: var(--fifth-pink);
   border: none;
@@ -417,10 +417,10 @@ nav img {
   padding: 10px 20px 10px 20px;
   transition: background-color 0.3s ease-in-out;
 }
-.favourite-container button:hover {
+.favorite-container button:hover {
   background-color: var(--secound-pink);
 }
-.favourite-container button:active {
+.favorite-container button:active {
   background-color: var(--first-green);
 }
 @media (min-width: 576px) {
@@ -450,7 +450,7 @@ nav img {
     gap: 32px;
   }
 }
-/* favourite */
+/* favorite */
 
 /* servises */
 .servise {
@@ -459,6 +459,7 @@ nav img {
   gap: 20px;
   justify-content: center;
   padding: 25px;
+  border-bottom: 2px solid var(--dark-gray);
 }
 .card-container {
   display: grid;
@@ -640,3 +641,105 @@ nav img {
   }
 }
 /* < opinion > */
+/* make it yours */
+
+.order-with-taste-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 0 30px 0;
+  border-top: 2px solid var(--dark-gray);
+  border-bottom: 2px solid var(--dark-gray);
+}
+.order-with-taste-container button {
+  margin-top: 50px;
+  background-color: var(--fifth-pink);
+  border: none;
+  border-radius: 40px;
+  color: #ffffff;
+  font-size: clamp(14px, 4vw, 18px);
+  padding: 10px 20px 10px 20px;
+  transition: background-color 0.3s ease-in-out;
+}
+.order-with-taste-container button:hover {
+  background-color: var(--secound-pink);
+}
+.order-with-taste-container button:active {
+  background-color: var(--first-green);
+}
+.order-with-taste-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 490px;
+}
+.order-with-taste-header h2 {
+  color: #000000;
+  font-size: clamp(28px, 5vw, 38px);
+  font-family: "Cormorant Garamond", serif;
+  margin-bottom: 10px;
+  font-weight: 900;
+}
+.order-with-taste-header p {
+  text-align: center;
+  width: 80%;
+  color: var(--fifth-pink);
+  margin-bottom: 25px;
+  font-size: clamp(12px, 2vw, 16px);
+  font-family: "Rubik", sans-serif;
+}
+.make-it-yours-flowers {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(2, 100px);
+}
+.make-it-yours-flowers article {
+  position: relative;
+  transition:   transform 0.2s ease-in-out;
+
+}
+.make-it-yours-flowers article:hover {
+  transform: scale(1.1, 1.1);
+}
+.make-it-yours-flowers article img {
+  width: 100px;
+  border-radius: 15px;
+}
+.make-it-yours-flowers article span {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background-color: #ffffff;
+  padding: 5px;
+  border-radius: 50%;
+  color: #2e2e2e;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}
+.make-it-yours-flowers article span:hover {
+  transform: scale(1.01, 1.05);
+  background-color: var(  --light-gray);
+  color: #000000;
+}
+.make-it-yours-flowers article span:active {
+  transform: scale(0.9, 0.9);
+}
+
+@media (min-width: 576px) {
+  .make-it-yours-flowers {
+    grid-template-columns: repeat(4, 100px);
+    gap: 25px;
+  }
+}
+@media (min-width: 992px) {
+  .make-it-yours-flowers {
+    grid-template-columns: repeat(8, 100px);
+    gap: 15px;
+  }
+}
+@media (min-width: 1200px) {
+  .make-it-yours-flowers {
+    gap: 30px;
+  }
+}
+/* make it yours */
