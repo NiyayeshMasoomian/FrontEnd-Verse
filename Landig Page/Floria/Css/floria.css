@@ -26,19 +26,18 @@ nav {
   display: flex;
   justify-content: space-between;
   display: none;
-  font-family: "Cormorant Garamond", serif;
-  font-weight: 700;
-  font-size: clamp(12px, 10vw, 20px);
+  font-family: "Rubik", sans-serif;
+  font-weight: 400;
+  font-size: clamp(12px, 7vw, 18px);
 }
 .menu li a {
   color: var(--title);
-  transition:
-    color 0.3s ease-in-out,
-    font-size 0.4s ease-in-out;
+  transition: all 0.3s ease-in-out;
 }
 .menu li a:hover {
-  color: var(--secound-green);
-  font-size: 22px;
+  color: var(  --description);
+
+
 }
 nav img {
   max-width: 190px;
@@ -54,13 +53,11 @@ nav img {
   background-color: transparent;
 }
 .icons i {
-  transition:
-    color 0.3s ease-in-out,
-    font-size 0.4s ease-in-out;
+  transition: all 0.3s ease-in-out;
 }
 .icons i:hover {
-  color: var(--secound-green);
-  font-size: 18px;
+  color: var(  --description);
+  transform: scale(1.2, 1.2);
 }
 
 @media (min-width: 768px) {
@@ -251,7 +248,9 @@ nav img {
   background-color: var(--gray);
   border-radius: 10px;
   padding: 20px;
+  transition: background-color 0.3s ease-in;
 }
+
 .model {
   font-size: clamp(18px, 3vw, 21px);
   font-family: "Rubik", sans-serif;
@@ -260,7 +259,7 @@ nav img {
 }
 @media (min-width: 576px) {
   .option-model {
-    grid-template-columns: repeat(4, 130px);
+    grid-template-columns: repeat(4, 125px);
     grid-template-areas: "vase vase bouqust bouqust" "vase vase bouqust bouqust" ". box box ." ". box box .";
   }
   .form {
@@ -340,7 +339,12 @@ nav img {
   font-family: "Rubik", sans-serif;
   position: relative;
   cursor: pointer;
+  transition: transform 0.3s ease-in-out;
 }
+.flower-card:hover {
+  transform: translateY(-12px);
+}
+
 .like {
   position: absolute;
   right: 20px;
@@ -477,7 +481,7 @@ nav img {
 }
 
 .services-cards {
-  background-color: var(--third-green);
+  background-color: var(--cream);
   line-height: 20px;
   padding: 10px;
   border-radius: 5px;
@@ -695,8 +699,7 @@ nav img {
 }
 .make-it-yours-flowers article {
   position: relative;
-  transition:   transform 0.2s ease-in-out;
-
+  transition: transform 0.2s ease-in-out;
 }
 .make-it-yours-flowers article:hover {
   transform: scale(1.1, 1.1);
@@ -718,7 +721,7 @@ nav img {
 }
 .make-it-yours-flowers article span:hover {
   transform: scale(1.01, 1.05);
-  background-color: var(  --light-gray);
+  background-color: var(--light-gray);
   color: #000000;
 }
 .make-it-yours-flowers article span:active {
