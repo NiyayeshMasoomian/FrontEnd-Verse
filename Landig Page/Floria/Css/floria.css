@@ -35,9 +35,7 @@ nav {
   transition: all 0.3s ease-in-out;
 }
 .menu li a:hover {
-  color: var(  --description);
-
-
+  color: var(--description);
 }
 nav img {
   max-width: 190px;
@@ -56,7 +54,7 @@ nav img {
   transition: all 0.3s ease-in-out;
 }
 .icons i:hover {
-  color: var(  --description);
+  color: var(--description);
   transform: scale(1.2, 1.2);
 }
 
@@ -345,18 +343,22 @@ nav img {
   transform: translateY(-12px);
 }
 
-.like {
+.like-toggler{
   position: absolute;
   right: 20px;
   top: 20px;
   font-size: 15px;
   background-color: #ffffff;
   border-radius: 100%;
-  color: rgb(82, 82, 82);
   text-align: center;
   padding: 8px;
+  color: #b5b5b5;
+  border: none;
 }
 
+.red {
+  color: var(--fifth-pink);
+}
 .flower-card div {
   display: flex;
   align-items: baseline;
@@ -372,8 +374,8 @@ nav img {
   font-size: 15px;
 }
 .flower-card img {
-  width: 190px;
-  height: 190px;
+  width: 193px;
+  height: 193px;
   border-top-left-radius: 10px;
   border-top-right-radius: 10px;
 }
@@ -411,7 +413,7 @@ nav img {
   width: 80%;
   font-family: "Rubik", sans-serif;
 }
-.favorite-container button {
+.btn-view {
   margin-top: 50px;
   background-color: var(--fifth-pink);
   border: none;
@@ -421,10 +423,10 @@ nav img {
   padding: 10px 20px 10px 20px;
   transition: background-color 0.3s ease-in-out;
 }
-.favorite-container button:hover {
+.btn-view:hover {
   background-color: var(--secound-pink);
 }
-.favorite-container button:active {
+.btn-view:active {
   background-color: var(--first-green);
 }
 @media (min-width: 576px) {
@@ -439,7 +441,7 @@ nav img {
 }
 @media (min-width: 992px) {
   .cards {
-    grid-template-columns: repeat(3, 195px);
+    grid-template-columns: repeat(4, 195px);
   }
 }
 @media (min-width: 1300px) {
@@ -450,7 +452,6 @@ nav img {
 }
 @media (min-width: 1400px) {
   .cards {
-    grid-template-columns: repeat(6, 195px);
     gap: 32px;
   }
 }
