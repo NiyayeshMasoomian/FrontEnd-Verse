@@ -18,7 +18,7 @@ nav {
   justify-content: space-between;
   align-items: center;
   background-color: #fefefe;
-  border-bottom: 1px solid #e5ddd6;
+  border-bottom: 1px solid var(--border-color);
 }
 .menu {
   display: flex;
@@ -29,17 +29,17 @@ nav {
   font-size: clamp(12px, 7vw, 18px);
 }
 .menu li a {
-  color: #82766f;
+  color: var(--text-secondary);
   transition: all 0.3s ease-in-out;
 }
 .menu li a:hover {
-  color: #8b3447;
+  color: var(--primary);
 }
 .menu li a :active {
-  color: #702638;
+  color: var(--primary-hover);
 }
 .collapce {
-  background-color: #ffffff;
+  background-color: var( --white);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -54,18 +54,18 @@ nav {
 }
 .collapce li {
   padding: 12px;
-  color: #82766f;
+  color: var(--text-secondary);
   align-self: center;
 }
 .close {
   position: absolute;
   top: 30px;
   right: 30px;
-  color: #82766f;
+  color: var(--text-secondary);
   transition: all 0.3s ease-in-out;
 }
 .close:hover {
-  color: #8b3447;
+  color: var(--primary);
 }
 .logo-menu {
   padding: 50px 0 0 0;
@@ -78,7 +78,7 @@ nav img {
   display: flex;
   flex-direction: row;
   gap: 5px;
-  color: #82766f;
+  color: var(--text-secondary);
   margin-right: 10px;
   margin-left: 15px;
   background-color: transparent;
@@ -87,7 +87,7 @@ nav img {
   transition: all 0.3s ease-in-out;
 }
 .icons i:hover {
-  color: #8b3447;
+  color: var(--primary);
   transform: scale(1.2, 1.2);
 }
 
@@ -147,17 +147,17 @@ nav img {
   font-weight: 800;
   min-width: 200px;
   max-width: 500px;
-  border: 1px solid #e5ddd6;
+  border: 1px solid var(--border-color);
   border-radius: 5px;
-  background-color: #ffffffc9;
+  background-color: var( --white)c9;
 }
 .hero-note {
   letter-spacing: 3px;
   font-size: clamp(12px, 5vw, 16px);
-  color: #8b3447;
+  color: var(--primary);
 }
 .hero-section div h1 {
-  color: #403a36;
+  color: var(--text-primary);
   font-size: clamp(35px, 5vw, 45px);
   line-height: 40px;
 }
@@ -166,10 +166,10 @@ nav img {
   color: #434343;
 }
 .btn {
-  color: #ffffff;
+  color: var( --white);
   border: none;
   padding: 5px 10px 5px 10px;
-  background-color: #8b3447;
+  background-color: var(--primary);
   font-size: clamp(13px, 3vw, 15px);
   border-radius: 20px;
   transition: all 0.4s ease-in-out;
@@ -178,11 +178,11 @@ nav img {
   background-color: transparent;
 }
 .btn:hover {
-  background-color: #702638;
+  background-color: var(--primary-hover);
   transform: translateY(-2px);
 }
 .btn:active {
-  background-color: #5f1f30;
+  background-color: var(--primary-active);
 }
 @media (min-width: 576px) {
   .hero-section div {
@@ -205,19 +205,19 @@ nav img {
   flex-direction: column;
   align-items: center;
   padding: 30px 0 30px 0;
-  border-top: 1px solid #e5ddd6;
-  border-bottom: 1px solid #e5ddd6;
-  background-color: #faf8f5;
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+  background-color: var(--main-bg);
 }
 .title-occasion {
-  color: #403a36;
+  color: var(--text-primary);
   font-size: clamp(28px, 5vw, 38px);
   font-family: "Cormorant Garamond", serif;
   margin-bottom: 10px;
   font-weight: 900;
 }
 .occasion-container p {
-  color: #82766f;
+  color: var(--text-secondary);
   margin-bottom: 25px;
   font-size: clamp(12px, 2vw, 16px);
   font-family: "Rubik", sans-serif;
@@ -240,8 +240,8 @@ nav img {
 }
 
 .occasion-card {
-  background-color: #faf8f5;
-  border: 1px solid #e5ddd6;
+  background-color: var(--main-bg);
+  border: 1px solid var(--border-color);
   width: 110px;
   border-radius: 10px;
   display: flex;
@@ -259,7 +259,7 @@ nav img {
   font-size: 13px;
   margin: 10px;
   font-weight: 400;
-  color: #403a36;
+  color: var(--text-primary);
 }
 .occasion-card div p {
   font-size: 15px;
@@ -281,19 +281,19 @@ nav img {
   flex-direction: column;
   align-items: center;
   gap: 15px;
-  background-color: #f3ede9;
+  background-color: var(--section-bg);
   border-radius: 10px;
   padding: 20px;
   transition: all 0.3s ease-in-out;
 }
 .form:hover {
-  background-color: #e9dad5;
+  background-color: var(--soft-blush);
 }
 .model {
   font-size: clamp(18px, 3vw, 21px);
   font-family: "Rubik", sans-serif;
   font-weight: 400;
-  color: #403a36;
+  color: var(--text-primary);
 }
 @media (min-width: 576px) {
   .option-model {
@@ -356,7 +356,7 @@ nav img {
   flex-direction: column;
   align-items: center;
   padding: 30px 0 30px 0;
-  background-color: #faf8f5;
+  background-color: var(--main-bg);
 }
 .cards {
   display: grid;
@@ -365,8 +365,8 @@ nav img {
   gap: 20px;
 }
 .flower-card {
-  background-color: #fffefc;
-  border: 1px solid #e5ddd6;
+  background-color: var( --card-bg);
+  border: 1px solid var(--border-color);
   box-shadow:
     5px 5px 10px rgba(64, 58, 54, 0.1),
     -5px -5px 10px rgba(64, 58, 54, 0.1);
@@ -389,7 +389,7 @@ nav img {
   right: 20px;
   top: 20px;
   font-size: 15px;
-  background-color: #faf8f5;
+  background-color: var(--main-bg);
   border-radius: 100%;
   text-align: center;
   padding: 8px;
@@ -398,10 +398,10 @@ nav img {
 }
 .like-toggler:hover {
   color: #c26062;
-  background-color: #f3ede9;
+  background-color: var(--section-bg);
 }
 .red {
-  color: #8b3447;
+  color: var(--primary);
 }
 .flower-card div {
   display: flex;
@@ -413,11 +413,11 @@ nav img {
   font-size: 20px;
   margin: 10px;
   font-weight: 400;
-  color: #403a36;
+  color: var(--text-primary);
 }
 .flower-card div p {
   font-size: 15px;
-  color: #8b3447;
+  color: var(--primary);
 }
 .flower-card img {
   width: 193px;
@@ -442,12 +442,12 @@ nav img {
 }
 .favorite-desc {
   margin-bottom: 35px;
-  color: #82766f;
+  color: var(--text-secondary);
   font-size: clamp(10px, 3vw, 15px);
 }
 .title-favorite {
   text-align: center;
-  color: #403a36;
+  color: var(--text-primary);
   font-size: clamp(28px, 5vw, 38px);
   font-family: "Cormorant Garamond", serif;
   margin-bottom: 10px;
@@ -460,19 +460,19 @@ nav img {
 }
 .btn-view {
   margin-top: 50px;
-  background-color: #8b3447;
+  background-color: var(--primary);
   border: none;
   border-radius: 40px;
-  color: #ffffff;
+  color: var( --white);
   font-size: clamp(14px, 4vw, 18px);
   padding: 10px 20px 10px 20px;
   transition: background-color 0.3s ease-in-out;
 }
 .btn-view:hover {
-  background-color: #702638;
+  background-color: var(--primary-hover);
 }
 .btn-view:active {
-  background-color: #5f1f30;
+  background-color: var(--primary-active);
 }
 @media (min-width: 576px) {
   .cards {
@@ -509,7 +509,7 @@ nav img {
   gap: 20px;
   justify-content: center;
   padding: 25px;
-  border-bottom: 1px solid #e5ddd6;
+  border-bottom: 1px solid var(--border-color);
   background-color: #f4f1ee;
 }
 .card-container {
@@ -521,14 +521,14 @@ nav img {
 }
 .title-services {
   text-align: center;
-  color: #403a36;
+  color: var(--text-primary);
   font-size: clamp(28px, 5vw, 38px);
   font-family: "Cormorant Garamond", serif;
   position: relative;
 }
 
 .services-cards {
-  background-color: #faf8f5;
+  background-color: var(--main-bg);
   border: 1px solid #e5dad4;
   line-height: 20px;
   padding: 10px;
@@ -546,23 +546,23 @@ nav img {
 }
 
 .services-cards h3 {
-  color: #403a36;
+  color: var(--text-primary);
   margin-bottom: 10px;
   font-size: clamp(13px, 3vw, 15px);
 }
 .services-cards p {
-  color: #82766f;
+  color: var(--text-secondary);
   font-size: clamp(12px, 1vw, 13px);
 }
 .services-cards span {
   align-self: center;
   width: 40%;
-  color: #8b3447;
+  color: var(--primary);
   padding: 30px;
   font-size: 35px;
   border-radius: 50%;
   text-align: center;
-  background-color: #ffffff;
+  background-color: var( --white);
 }
 .services-cards section {
   display: flex;
@@ -602,7 +602,7 @@ nav img {
   display: flex;
   justify-content: center;
   position: relative;
-  border-top: 1px solid #e5ddd6;
+  border-top: 1px solid var(--border-color);
 }
 .opinion {
   display: flex;
@@ -622,14 +622,14 @@ nav img {
   font-weight: 800;
   border: 1px solid #000000;
   border-radius: 5px;
-  background-color: #faf8f5;
+  background-color: var(--main-bg);
 }
 .opinion-note h4 {
   font-size: clamp(35px, 5vw, 45px);
-  color: #403a36;
+  color: var(--text-primary);
 }
 .opinion-note p {
-  color: #82766f;
+  color: var(--text-secondary);
   margin-top: 10px;
   font-family: "Rubik", sans-serif;
   font-size: clamp(12px, 2vw, 14px);
@@ -648,15 +648,15 @@ nav img {
   padding: 10px 10px 10px 15px;
   border-radius: 20px;
   border: 1px solid #d8d0ca;
-  background-color: #faf8f5;
-  color: #403a36;
+  background-color: var(--main-bg);
+  color: var(--text-primary);
   font-size: 16px;
   transition: all 0.3s ease-in-out;
 }
 .opinion-container form input:focus {
-  background-color: #ffffff;
-  color: #403a36;
-  border: 1px solid #c99596;
+  background-color: var( --white);
+  color: var(--text-primary);
+  border: 1px solid var( --dusty-rose);
   box-shadow:
     0 0 0 3px rgba(201, 149, 150, 0.15),
     0 4px 12px rgba(139, 52, 71, 0.1);
@@ -666,20 +666,20 @@ nav img {
 }
 .opinion-container form button {
   border-radius: 20px;
-  border: 1px solid #8b3447;
-  background-color: #8b3447;
-  color: #ffffff;
+  border: 1px solid var(--primary);
+  background-color: var(--primary);
+  color: var( --white);
   font-size: 16px;
   padding: 10px;
   transition: all 0.3s ease-in-out;
 }
 .opinion-container form button:hover {
-  background-color: #702638;
-  border: 1px solid #702638;
+  background-color: var(--primary-hover);
+  border: 1px solid var(--primary-hover);
 }
 .opinion-container form button:active {
-  background-color: #5f1f30;
-  border: 1px solid #5f1f30;
+  background-color: var(--primary-active);
+  border: 1px solid var(--primary-active);
 }
 @media (min-width: 768px) {
   .opinion {
@@ -698,25 +698,25 @@ nav img {
   flex-direction: column;
   align-items: center;
   padding: 30px 0 30px 0;
-  border-top: 1px solid #e5ddd6;
-  border-bottom: 1px solid #e5ddd6;
-  background-color: #faf8f5;
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+  background-color: var(--main-bg);
 }
 .order-with-taste-container button {
   margin-top: 50px;
-  background-color: #8b3447;
+  background-color: var(--primary);
   border: none;
   border-radius: 40px;
-  color: #ffffff;
+  color: var( --white);
   font-size: clamp(14px, 4vw, 18px);
   padding: 10px 20px 10px 20px;
   transition: background-color 0.3s ease-in-out;
 }
 .order-with-taste-container button:hover {
-  background-color: #702638;
+  background-color: var(--primary-hover);
 }
 .order-with-taste-container button:active {
-  background-color: #5f1f30;
+  background-color: var(--primary-active);
 }
 .order-with-taste-header {
   display: flex;
@@ -725,7 +725,7 @@ nav img {
   max-width: 490px;
 }
 .order-with-taste-header h2 {
-  color: #403a36;
+  color: var(--text-primary);
   font-size: clamp(28px, 5vw, 38px);
   font-family: "Cormorant Garamond", serif;
   margin-bottom: 10px;
@@ -734,7 +734,7 @@ nav img {
 .order-with-taste-header p {
   text-align: center;
   width: 80%;
-  color: #82766f;
+  color: var(--text-secondary);
   margin-bottom: 25px;
   font-size: clamp(12px, 2vw, 16px);
   font-family: "Rubik", sans-serif;
@@ -762,17 +762,17 @@ nav img {
   position: absolute;
   bottom: 10px;
   right: 10px;
-  background-color: #ffffff;
+  background-color: var( --white);
   padding: 5px;
   border-radius: 50%;
-  color: #8b3447;
+  color: var(--primary);
   transition: all 0.2s ease-in-out;
   cursor: pointer;
 }
 .make-it-yours-flowers article span:hover {
   transform: scale(1.01, 1.05);
 
-  color: #8b3447;
+  color: var(--primary);
 }
 .make-it-yours-flowers article span:active {
   transform: scale(0.9, 0.9);
@@ -838,7 +838,7 @@ footer {
 .footer-list {
   margin: 30px 30px 0 30px;
   padding-bottom: 30px;
-  border-bottom: 1px solid #e5ddd6;
+  border-bottom: 1px solid var(--border-color);
 }
 .footer-list p {
   font-size: clamp(15px, 2vw, 18px);
