@@ -39,11 +39,11 @@ nav {
   color: var(--primary-hover);
 }
 .collapce {
-  background-color: var( --white);
+  background-color: #FEFEFE;
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: 75%;
+  width: 65%;
   gap: 5px;
   position: fixed;
   top: 0;
@@ -54,7 +54,7 @@ nav {
 }
 .collapce li {
   padding: 12px;
-  color: var(--text-secondary);
+  color: var(--section-bg);
   align-self: center;
 }
 .close {
@@ -149,7 +149,7 @@ nav img {
   max-width: 500px;
   border: 1px solid var(--border-color);
   border-radius: 5px;
-  background-color: #fefefebc;
+  background-color: #f4f4f4d2;
 }
 .hero-note {
   letter-spacing: 3px;
@@ -799,7 +799,7 @@ nav img {
 
 /* footer */
 footer {
-  background-color: #65745e;
+  background-color: var(--footer-green);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -816,7 +816,7 @@ footer {
   transition: color 0.3s ease-in-out;
 }
 .footer-link:hover {
-  color: #e5b9b5;
+  color: #ff9b5df7;
 }
 .footer-list h4 {
   margin-bottom: 25px;
@@ -881,15 +881,12 @@ footer {
   right: 0;
 }
 .heart {
-  color: #f88387;
+  color: #ff8185;
 }
 .author {
   color: #f7eade;
-  transition: color 0.3s ease-in;
 }
-.author:hover {
-  color: #ac8683;
-}
+
 .about-footer {
   border-bottom: none;
 }
